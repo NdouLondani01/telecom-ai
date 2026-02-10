@@ -1,0 +1,25 @@
+name,type,data_gb,voice_minutes,validity_days,price
+Daily Data 200MB,data,0.2,0,1,10
+Daily Data 500MB,data,0.5,0,1,20
+Daily Data 1GB,data,1,0,1,35
+Weekly Data 1GB,data,1,0,7,49
+Weekly Data 2GB,data,2,0,7,79
+Weekly Data 5GB,data,5,0,7,129
+Monthly Data 1GB,data,1,0,30,99
+Monthly Data 3GB,data,3,0,30,149
+Monthly Data 5GB,data,5,0,30,199
+Monthly Data 10GB,data,10,0,30,299
+Monthly Data 20GB,data,20,0,30,499
+Daily Voice 20 Min,voice,0,20,1,10
+Daily Voice 60 Min,voice,0,60,1,25
+Weekly Voice 100 Min,voice,0,100,7,50
+Weekly Voice 250 Min,voice,0,250,7,99
+Monthly Voice 500 Min,voice,0,500,30,199
+Monthly Voice 1000 Min,voice,0,1000,30,349
+Daily Combo 200MB + 20 Min,combo,0.2,20,1,15
+Weekly Combo 1GB + 100 Min,combo,1,100,7,89
+Monthly Combo 3GB + 300 Min,combo,3,300,30,249
+Monthly Combo 10GB + 600 Min,combo,10,600,30,499
+
+
+
